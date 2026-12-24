@@ -7,7 +7,7 @@
     "@material-ui/icons": "^4.9.1",
     "@material-ui/lab": "^4.0.0-alpha.56",
     "@vitejs/plugin-react": "^2.0.1",
-    "axios": "^1.2.1",
+    "axios": "^1.22.0",
     "clsx": "^1.1.1",
     "material-ui-popup-state": "^1.6.1",
     "moment": "^2.27.0",
